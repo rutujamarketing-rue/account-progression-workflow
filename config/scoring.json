@@ -1,0 +1,30 @@
+{
+  "windowDays": 60,
+  "halfLifeDays": 21,
+  "perPersonDailyCap": 8,
+  "hotThreshold": 15,
+  "handRaiserWindowDays": 14,
+  "bonuses": {
+    "multiChannel": { "minChannels": 3, "points": 5 },
+    "multiPerson": { "minPeople": 2, "points": 4 }
+  },
+  "touches": {
+    "ad_impression":        { "weight": 0.5, "stage": "aware" },
+    "email_open":           { "weight": 0.5, "stage": "aware" },
+    "reaction":             { "weight": 1,   "stage": "aware" },
+    "follow":               { "weight": 2,   "stage": "engaged" },
+    "newsletter_subscribe": { "weight": 2,   "stage": "engaged" },
+    "comment":              { "weight": 3,   "stage": "engaged" },
+    "email_click":          { "weight": 3,   "stage": "engaged" },
+    "ad_click":             { "weight": 3,   "stage": "engaged" },
+    "blog_view":            { "weight": 3,   "stage": "engaged" },
+    "repeat_visit":         { "weight": 2,   "stage": "engaged" },
+    "case_study_view":      { "weight": 4,   "stage": "intent" },
+    "service_page_view":    { "weight": 5,   "stage": "intent" },
+    "dm_reply":             { "weight": 8,   "stage": "conversation", "handRaiser": true },
+    "email_reply":          { "weight": 8,   "stage": "conversation", "handRaiser": true },
+    "form_fill":            { "weight": 10,  "stage": "conversation", "handRaiser": true },
+    "demo_request":         { "weight": 10,  "stage": "conversation", "handRaiser": true },
+    "unsubscribe":          { "weight": -5,  "stage": null }
+  }
+}
