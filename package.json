@@ -1,0 +1,12 @@
+{
+  "name": "account-progression-workflow",
+  "version": "0.1.0",
+  "description": "Full-funnel account progression tracking: touches from LinkedIn, paid, website and email scored into stages and lanes for sales.",
+  "main": "src/score.js",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
