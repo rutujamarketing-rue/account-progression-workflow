@@ -1,0 +1,7 @@
+account,fit,suppressed
+Account A,A,false
+Account B,A,false
+Account C,B,false
+Account D,A,false
+Account E,B,true
+Account F,C,false
