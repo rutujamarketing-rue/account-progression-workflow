@@ -1,0 +1,17 @@
+account,person,channel,type,timestamp
+Account A,p1,linkedin,reaction,2026-11-20T09:00:00Z
+Account A,p1,linkedin,comment,2026-11-24T09:00:00Z
+Account A,p1,email,email_click,2026-11-27T09:00:00Z
+Account A,p1,website,service_page_view,2026-11-29T09:00:00Z
+Account A,p1,website,demo_request,2026-12-01T08:00:00Z
+Account B,p2,linkedin,comment,2026-11-25T09:00:00Z
+Account B,p2,email,email_click,2026-11-26T09:00:00Z
+Account B,p2,website,case_study_view,2026-11-28T09:00:00Z
+Account B,p2,website,service_page_view,2026-11-30T09:00:00Z
+Account B,p3,linkedin,reaction,2026-11-30T09:00:00Z
+Account B,p3,paid,ad_click,2026-12-01T09:00:00Z
+Account C,p4,linkedin,comment,2026-11-29T09:00:00Z
+Account C,p4,linkedin,follow,2026-11-29T10:00:00Z
+Account D,p5,linkedin,reaction,2026-10-20T09:00:00Z
+Account E,p6,linkedin,comment,2026-11-28T09:00:00Z
+Account F,p7,email,email_click,2026-11-30T09:00:00Z
