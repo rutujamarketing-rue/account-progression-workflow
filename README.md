@@ -73,3 +73,10 @@ The data in `data/` is fictional.
 ## License
 
 MIT
+
+
+## About me
+
+Built by Rutuja Ghodke, a B2B digital marketer working across SEO, paid, social and content, with a focus on AI workflows and automation.
+
+Connect with me on [LinkedIn](https://www.linkedin.com/in/rutuja-ghodke/).
